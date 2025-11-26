@@ -43,6 +43,11 @@ app.get('/api/v1/protected-route', authMiddleware, (req, res) => {
   res.json({ message: 'Acceso permitido', user: req.user });
 });
 
+// Ruta de prueba para verificar conexión frontend-backend
+app.get('/api/test', (req, res) => {
+  res.json({ message: 'Backend funcionando' });
+});
+
 // Middleware de manejo de errores (si algo falla en cualquier ruta)
 app.use(errorMiddleware);
 

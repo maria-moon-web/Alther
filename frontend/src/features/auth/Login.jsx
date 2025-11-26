@@ -1,3 +1,4 @@
+import BackendTest from '../../BackendTest';
 import React, { useState } from 'react';
 import { useNavigate, useLocation } from 'react-router-dom';
 import './login.css'; // Ruta corregida
@@ -84,6 +85,7 @@ const Login = () => {
         </p>
         {error && <p style={{ color: 'red' }}>{error}</p>}
       </div>
+<BackendTest />
 
       {/* Footer */}
       <footer style={{ backgroundColor: '#333', color: 'white', padding: '20px 0', textAlign: 'center', marginTop: '40px' }}>
